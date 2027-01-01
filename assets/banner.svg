@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" role="img" aria-label="AndesOps Community: Learn, share and build it with us">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f2a"/><stop offset="1" stop-color="#134152"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b1f2a"/><stop offset=".55" stop-color="#0b1f2a" stop-opacity=".82"/><stop offset="1" stop-color="#0b1f2a" stop-opacity="0"/></linearGradient>
+    <clipPath id="card"><rect width="1280" height="300" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1280" height="300" fill="url(#sky)"/>
+    <path d="M480 300 L620 214 L742 176 L800 214 L858 92 L916 178 L962 150 L1006 176 L1066 62 L1132 176 L1188 128 L1280 206 V300 Z" fill="#1f6073"/>
+    <path d="M858 92 L884 130 L868 142 L856 128 L842 146 L836 134 Z M1066 62 L1096 114 L1078 128 L1064 108 L1046 130 L1040 108 Z M1188 128 L1216 151 L1200 158 L1188 148 L1174 160 L1168 144 Z" fill="#e8f1f2" opacity=".9"/>
+    <path d="M360 300 L560 250 L700 236 L812 262 L930 214 L1040 258 L1150 218 L1280 262 V300 Z" fill="#17495a"/>
+    <path d="M200 300 L520 280 L760 268 L980 284 L1130 262 L1280 288 V300 Z" fill="#0f3340"/>
+    <rect width="820" height="300" fill="url(#fade)"/>
+    <g stroke="#e8f1f2" stroke-opacity=".75" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"><line x1="742" y1="176" x2="858" y2="92"/><line x1="858" y1="92" x2="962" y2="150"/><line x1="962" y1="150" x2="1066" y2="62"/><line x1="1066" y1="62" x2="1188" y2="128"/></g>
+    <circle cx="742" cy="176" r="7" fill="#e8f1f2"/><circle cx="858" cy="92" r="7" fill="#e8f1f2"/><circle cx="962" cy="150" r="7" fill="#e8f1f2"/><circle cx="1188" cy="128" r="7" fill="#e8f1f2"/>
+    <circle cx="1066" cy="62" r="17" fill="#f28c38" fill-opacity=".28"/><circle cx="1066" cy="62" r="9" fill="#f28c38"/>
+    <text x="64" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" fill="#ffffff">AndesOps Community</text>
+    <rect x="66" y="172" width="56" height="5" rx="2.5" fill="#f28c38"/>
+    <text x="64" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" fill="#c9dde2">Learn, share and build it with us</text>
+  </g>
+</svg>

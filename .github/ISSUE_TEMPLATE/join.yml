@@ -1,0 +1,30 @@
+name: Join the AndesOps community
+description: Get an invitation to the AndesOps organization on GitHub. It takes one minute.
+title: "Please invite me to AndesOps"
+labels: [join]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Welcome! GitHub sends the invitation as soon as you submit this form. You can write in English or Spanish.
+
+        **This page is public.** Do not write your email, your phone number or private information.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: The name you want us to call you.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: How did you find AndesOps, and why would you like to join? Optional.
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Code of conduct
+      options:
+        - label: I agree to follow the [code of conduct](https://github.com/AndesOps/.github/blob/main/CODE_OF_CONDUCT.md).
+          required: true
