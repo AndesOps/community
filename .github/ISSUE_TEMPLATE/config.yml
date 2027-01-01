@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a problem or propose a rule
+    url: https://github.com/AndesOps/andesops/issues/new/choose
+    about: This repository is only for joining the community.
+  - name: Guides
+    url: https://github.com/AndesOps/andesops-docs
+    about: How to start, read a review, write a policy and solve common problems.
