@@ -15,9 +15,11 @@ WELCOME = """Welcome to AndesOps! GitHub has sent you an invitation.
 
 1. Accept it at {link}. It expires in 7 days.
 2. To show AndesOps in your profile, make your membership public at {people}.
-3. Try AndesOps with `pip install andesops` and [this guide]({guide}), and tell us how it went.
+3. Try AndesOps with `pip install andesops` and [this guide]({guide}), and [tell us how it went]({review}).
+4. Found a problem, or have an idea? [Report it here]({report}).
 
-_¡Bienvenido a AndesOps! Acepta la invitación en el primer enlace; vence en 7 días._"""
+_¡Te damos la bienvenida a AndesOps! Acepta la invitación en el primer enlace; vence en 7 días. Si
+encuentras un problema o tienes una idea, [escríbenos aquí]({report}), también en español._"""
 PENDING = """You already have an invitation waiting. Accept it at {link}.
 
 _Ya tienes una invitación pendiente. Acéptala en el enlace._"""
@@ -28,6 +30,8 @@ FAILED = """We could not send the invitation now. This issue stays open and a ma
 
 _No pudimos enviar la invitación ahora. Una persona del equipo lo revisará._"""
 GUIDE = "https://github.com/AndesOps/andesops-docs/blob/main/docs/getting-started.md"
+REPORT = "https://github.com/AndesOps/andesops/issues/new/choose"
+REVIEW = "https://github.com/AndesOps/.github/issues/new?template=first-review.yml"
 
 
 class RequestError(Exception):
@@ -78,7 +82,8 @@ def main(env):
         print(f"::error title=Invitation::GitHub answered {error.args[0] or 'nothing valid'}.")
         invited, text = False, FAILED
     text = text.format(link=f"https://github.com/orgs/{organization}/invitation",
-                       people=f"https://github.com/orgs/{organization}/people", guide=GUIDE)
+                       people=f"https://github.com/orgs/{organization}/people", guide=GUIDE,
+                       report=REPORT, review=REVIEW)
     path = f"/repos/{repository}/issues/{issue}"
     request(api, env["ISSUES_TOKEN"], "POST", path + "/comments", {"body": text})
     if invited:

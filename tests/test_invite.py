@@ -61,6 +61,7 @@ class InviteTests(unittest.TestCase):
         comment = self.server.calls[2]
         self.assertEqual(comment[:3], ("POST", ISSUE + "/comments", "issues"))
         self.assertIn("https://github.com/orgs/AndesOps/invitation", comment[3]["body"])
+        self.assertIn("https://github.com/AndesOps/andesops/issues/new/choose", comment[3]["body"])
         self.assertNotIn("{", comment[3]["body"])
         self.assertEqual(self.server.calls[3][:3], ("PATCH", ISSUE, "issues"))
         self.assertEqual(self.server.calls[3][3]["state"], "closed")
