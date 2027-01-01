@@ -40,6 +40,7 @@ need it to [contribute](https://github.com/AndesOps/.github/blob/main/CONTRIBUTI
 
 - [Try AndesOps](https://github.com/AndesOps/andesops-docs/blob/main/docs/getting-started.md) in five minutes, without an account of any cloud.
 - [Tell us about your first review](https://github.com/AndesOps/.github/issues/new?template=first-review.yml). It is the most useful help now.
+- [Report a problem](https://github.com/AndesOps/andesops/issues/new/choose) or share an idea. You do not need to be a member.
 - [Propose a rule](https://github.com/AndesOps/.github/issues/new?template=rule.yml), or improve a guide.
 
 ## How the invitation works
